@@ -1,0 +1,6 @@
+ch=input("enter a charcter:")
+print("ASCII value of ",ch,"=",ord(ch))
+print("given charcter:",chr(ord(ch)))
+a=input("enter lowercase letter:")
+b=input("enter uppercase letter:")
+print("difference between uppercase and lowercase leters=",ord(a)-ord(b))
